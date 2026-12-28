@@ -1,85 +1,91 @@
-Hi! My name is Luís Fernandes
-======================================================================================================================================
+# Hi, I'm Luís Fernandes 👋
 
-<br>
+Software Engineer based in Switzerland 🇨🇭
 
-I’m a C# / .NET developer with a strong background in enterprise automation and financial systems.  
-I previously spent several years designing and maintaining large-scale automation solutions, which gave me solid experience with robust, production-grade .NET codebases.
+My background spans software development, enterprise automation
+and financial systems, with experience across banking, insurance
+and financial services.
 
-<br>
+I've developed reusable C# components, automation frameworks,
+API integrations and financial reporting applications, working
+across the full software development lifecycle.
 
-* 🌍 Based in Switzerland 🇨🇭
-* ✉️ Contact: [lprfernandes@gmail.com](mailto:lprfernandes@gmail.com)
-* 🧠 Tech stack: C#, .NET, ASP.NET Core, Angular, SQL
-* ⚙️ Exploring backend architecture, systems integration and modern .NET development.
+My current technical interests include backend architecture,
+reliable integrations and modern .NET development.
 
+## 🛠️ Technical Expertise
 
-<br>
+| Area | Technologies |
+|------|-------------|
+| Languages | C#, Python, SQL, VBA, VB.NET |
+| Backend | .NET, ASP.NET Core, REST APIs, LINQ |
+| Data | Entity Framework Core, SQL Server, SQLite |
+| Testing | xUnit, Integration Testing, Regression Testing |
+| DevOps | Azure DevOps, Git, NuGet, CI/CD |
+| Automation | UiPath, Automation Anywhere, Blue Prism |
+| Frontend | Blazor, HTML, CSS, JavaScript |
 
-## Repository Structure
+## 🚀 Selected Projects
 
-My GitHub is intentionally organized across multiple **organizations**, each serving a specific purpose in my development as a .NET developer.
-<br><br>
+### [Library Minimal API](https://github.com/lprfernandes-projects/libraryapi)
 
+A REST API for managing a book catalogue, exploring modern
+backend development practices with .NET 10.
 
+- ASP.NET Core Minimal APIs
+- Entity Framework Core and SQLite
+- Dependency injection and separation of concerns
+- OpenAPI documentation and input validation
+- Integration testing with xUnit and WebApplicationFactory
+- Isolated in-memory SQLite testing
 
-### [📚 Learning](https://github.com/lprfernandes-learning)
-**Purpose:** Continuous learning and fundamentals  
-**Content:**  
-- Data Structures & Algorithms  
-- LeetCode exercises and reviews  
-- C# / .NET concepts and experiments  
+### [SafeVault](https://github.com/lprfernandes-portfolio/safeVault)
 
-<br>
+An ASP.NET Core MVC learning project exploring secure
+application development.
 
----
+- Authentication and role-based authorisation
+- Input validation and parameterised queries
+- Password hashing
+- Automated security tests
 
+### [InventoryHub](https://github.com/lprfernandes-portfolio/InventoryHub)
 
-### [🧪 Katas](https://github.com/lprfernandes-katas)
-**Purpose:** Deliberate practice of core techniques until they become second nature  
-**Content:**  
-- Small, focused exercises  
-- Repetition of patterns, language features, and problem-solving techniques  
-- Emphasis on correctness, clarity, and speed  
+A full-stack inventory dashboard demonstrating communication
+between a Blazor WebAssembly client and an ASP.NET Core API.
 
-<br>
+- Client-server integration
+- REST API consumption
+- Error handling and request optimisation
 
----
+## 🧩 Professional Background
 
+My professional experience includes:
 
-### [🚀 Projects](https://github.com/lprfernandes-projects)
-**Purpose:** Practical application and experimentation  
-**Content:**  
-- Personal project ideas  
-- Forked repositories adapted and extended with my own implementations  
-- Exploration of architectures, tools, and integrations  
+- Developing financial reporting applications and data integrations
+- Designing reusable enterprise automation frameworks
+- Building and distributing custom .NET components
+- Integrating REST and SOAP services
+- Implementing automated testing and deployment pipelines
+- Technical leadership, code reviews and mentoring
 
-<br>
+Professional projects remain confidential.
+The repositories shared here represent personal development,
+technical exploration and academic work.
 
----
+## 📂 Repository Ecosystem
 
+I organise my repositories across five dedicated organisations.
 
-### [🧩 Portfolio](https://github.com/lprfernandes-portfolio)
-**Purpose:** Curated showcase of selected work  
-**Content:**  
-- Projects I want to present publicly  
-- Cleaned, documented, and production-ready repositories  
-- Focus on design decisions and code quality  
+| Organisation | Purpose |
+|-------------|---------|
+| [🚀 Projects](https://github.com/lprfernandes-projects) | Personal software projects and integrations |
+| [🧩 Portfolio](https://github.com/lprfernandes-portfolio) | Selected development projects and coursework |
+| [📚 Learning](https://github.com/lprfernandes-learning) | Technical notes, concepts and experiments |
+| [🧪 Katas](https://github.com/lprfernandes-katas) | Deliberate practice and programming exercises |
+| [🎓 Academic](https://github.com/lprfernandes-masters) | Computer Science coursework at the University of Liverpool |
 
+## 🌍 Connect
 
-<br>
-
----
-
-
-### [🎓 Masters](https://github.com/lprfernandes-masters)
-**Purpose:** Academic work for my MSc in Computer Science  
-**Institution:** University of Liverpool  
-**Content:**  
-- Coursework and assignments  
-- Academic and research-oriented projects  
-- Group and individual university projects  
-
-<br><br>
-
-<p align="left"> <a href="https://www.linkedin.com/in/lprfernandes" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /> </picture> </a></p>
+- [LinkedIn](https://www.linkedin.com/in/lprfernandes/)
+- [LeetCode](https://leetcode.com/u/lprfernandes/)
