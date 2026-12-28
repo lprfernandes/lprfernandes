@@ -11,7 +11,7 @@ I previously spent several years designing and maintaining large-scale automatio
 * 🌍 Based in Switzerland 🇨🇭
 * ✉️ Contact: [lprfernandes@gmail.com](mailto:lprfernandes@gmail.com)
 * 🧠 Tech stack: C#, .NET, ASP.NET Core, Angular, SQL
-* 🤝 Open to collaborating on .NET and backend-focused projects
+* ⚙️ Exploring backend architecture, systems integration and modern .NET development.
 
 
 <br>
